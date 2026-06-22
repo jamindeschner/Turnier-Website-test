@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volleyball Turnier-Zentrale</title>
+    <style>
+        :root {
+            --bg-color: #121824;
+            --card-bg: #1e293b;
+            --accent: #f59e0b;
+            --accent-hover: #d97706;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; padding: 40px 0; border-bottom: 2px solid var(--card-bg); }
+        header h1 { font-size: 2.5rem; color: var(--text-main); margin-bottom: 10px; }
+        header h1 span { color: var(--accent); }
+        header p { color: var(--text-muted); font-size: 1.1rem; }
+        .grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 30px; }
+        @media (min-width: 768px) { .grid { grid-template-columns: 1fr 1fr; } .full-width { grid-column: span 2; } }
+        .card { background-color: var(--card-bg); padding: 25px; border-radius: 12px; border-left: 4px solid var(--accent); box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .card h2 { margin-bottom: 15px; font-size: 1.4rem; display: flex; align-items: center; gap: 10px; }
+        .badge { background: var(--accent); color: var(--bg-color); padding: 3px 8px; font-size: 0.8rem; font-weight: bold; border-radius: 4px; inline-size: max-content; }
+        ul { list-style: none; }
+        li { margin-bottom: 10px; display: flex; justify-content: space-between; border-bottom: 1px dashed #334155; padding-bottom: 5px; }
+        li span:first-child { color: var(--text-muted); }
+        .btn { display: inline-block; background-color: var(--accent); color: var(--bg-color); padding: 12px 24px; font-weight: bold; border-radius: 8px; text-decoration: none; text-align: center; margin-top: 15px; transition: background 0.2s; }
+        .btn:hover { background-color: var(--accent-hover); }
+        footer { text-align: center; margin-top: 50px; padding: 20px; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏐 Volleyball <span>Turnier-Info</span></h1>
+        <p>Alle aktuellen Informationen auf einen Blick – Speicher dir diesen Link!</p>
+    </header>
+
+    <div class="grid">
+        <!-- NÄCHSTES TURNIER -->
+        <div class="card full-width">
+            <div class="badge">NÄCHSTES EVENT</div>
+            <h2 style="margin-top: 5px;">🏆 Mixed-Hallen-Turnier 2026</h2>
+            <p>Unser großes Saisonturnier steht an. Hier sind die Eckdaten für alle Teams:</p>
+            <div style="margin-top: 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                <div><strong>📅 Datum:</strong> Samstag, 14. November 2026</div>
+                <div><strong>⏰ Einlass/Warm-up:</strong> Ab 09:00 Uhr</div>
+                <div><strong>📢 Kapitänsbesprechung:</strong> 09:30 Uhr</div>
+                <div><strong>🏐 Erster Aufschlag:</strong> 10:00 Uhr</div>
+            </div>
+            <a href="mailto:deine-mail@beispiel.de?subject=Anmeldung Volleyballturnier" class="btn">Jetzt Team anmelden</a>
+        </div>
+
+        <!-- ALLGEMEINE INFOS -->
+        <div class="card">
+            <h2>📍 Location & Anfahrt</h2>
+            <ul>
+                <li><span>Halle:</span> Sporthalle am Sportzentrum</li>
+                <li><span>Straße:</span> Musterstraße 12</li>
+                <li><span>PLZ/Ort:</span> 12345 Musterstadt</li>
+                <li><span>Parken:</span> Kostenlos direkt vor der Halle</li>
+            </ul>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: var(--text-muted);">ℹ️ Bitte saubere Hallenschuhe mitbringen (non-marking!).</p>
+        </div>
+
+        <!-- TURNIERMODUS -->
+        <div class="card">
+            <h2>⚙️ Spielmodus & Regeln</h2>
+            <ul>
+                <li><span>Modus:</span> Mixed (mind. 2 Frauen auf dem Feld)</li>
+                <li><span>Netzhöhe:</span> 2,35 m</li>
+                <li><span>Sätze:</span> 2 Gewinnsätze bis 21 (Max. 3)</li>
+                <li><span>Ballmarke:</span> Mikasa V200W</li>
+            </ul>
+        </div>
+
+        <!-- BUFFET -->
+        <div class="card">
+            <h2>🥞 Verpflegung / Buffet</h2>
+            <p>Für das leibliche Wohl ist wie immer gesorgt! Wir bieten Kaffee, belegte Brötchen, Kuchen und Kaltgetränke zu fairen Preisen an.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: var(--accent);">👉 Tradition: Jedes angemeldete Team bringt bitte einen Kuchen oder Salat für das Buffet mit!</p>
+        </div>
+
+        <!-- TEAMS -->
+        <div class="card">
+            <h2>👥 Angemeldete Teams</h2>
+            <ul>
+                <li><span>1. Die Block-Monster</span> ✅ Bestätigt</li>
+                <li><span>2. Netztester 05</span> ✅ Bestätigt</li>
+                <li><span>3. Pritsch Perfekt</span> ⏳ Ausstehend</li>
+                <li><span>4. Schmetterlinge</span> ✅ Bestätigt</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Volleyball-Turnierorganisation | <a href="#" style="color: var(--text-muted);">Impressum & Datenschutz</a></p>
+    </footer>
+</div>
+
+</body>
+</html>
